@@ -1,0 +1,66 @@
+{
+  "best_model": "Random Forest (tuned)",
+  "decision_threshold_default": 0.5,
+  "decision_threshold_f1_tuned": 0.43,
+  "features": [
+    "ph",
+    "Hardness",
+    "Solids",
+    "Chloramines",
+    "Sulfate",
+    "Conductivity",
+    "Organic_carbon",
+    "Trihalomethanes",
+    "Turbidity"
+  ],
+  "target": "Potability (1 = potable, 0 = not potable)",
+  "test_metrics_threshold_0.5": {
+    "Accuracy": 0.6616,
+    "Precision": 0.5794,
+    "Recall": 0.4844,
+    "F1": 0.5277,
+    "ROC-AUC": 0.6709,
+    "Train F1": 0.985
+  },
+  "train_feature_ranges": {
+    "ph": [
+      0.227,
+      13.541
+    ],
+    "Hardness": [
+      47.432,
+      323.124
+    ],
+    "Solids": [
+      320.943,
+      61227.196
+    ],
+    "Chloramines": [
+      0.352,
+      13.044
+    ],
+    "Sulfate": [
+      129.0,
+      481.031
+    ],
+    "Conductivity": [
+      181.484,
+      753.343
+    ],
+    "Organic_carbon": [
+      2.2,
+      27.007
+    ],
+    "Trihalomethanes": [
+      0.738,
+      124.0
+    ],
+    "Turbidity": [
+      1.492,
+      6.739
+    ]
+  },
+  "sklearn_version": "1.9.1",
+  "random_state": 42,
+  "disclaimer": "Educational screening model only. NOT a substitute for laboratory water testing."
+}
